@@ -4,12 +4,12 @@ project:
   title: "Tiny Tapeout_Buzzer" # Project title
   author: "yx" # Your name
   discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "Buzzer and light" # One line description of what your project does
+  description: "A circuit using an RGB LED for visual output and a buzzer for audio feedback." # One line description of what your project does
   language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
-  tiles: "micro" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
+  tiles: "1x1" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
@@ -25,12 +25,12 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
+  uo[0]: "RGB_RED"
+  uo[1]: "RGB1_COM"
+  uo[2]: "RGB1_G"
+  uo[3]: "RGB1_B"
+  uo[4]: "BZ1_1"
+  uo[5]: "BZ1_2"
   uo[6]: ""
   uo[7]: ""
 
